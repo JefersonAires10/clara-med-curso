@@ -1,0 +1,42 @@
+:root {
+  /* ── Colors ── */
+  --color-pink:        #ffb8e4;
+  --color-pink-deep:   #f472b6;
+  --color-yellow:      #ffde59;
+  --color-brown:       #402011;
+  --color-brown-mid:   #7a4025;
+  --color-brown-dark:  #1a0a05;
+  --color-off-white:   #F8FAFC;
+  --color-white:       #ffffff;
+
+  --grad-hero:    linear-gradient(135deg, #fff5fb 0%, #fffbe8 50%, #fff0f8 100%);
+  --grad-notas:   linear-gradient(135deg, var(--color-brown) 0%, #5a2d1a 100%);
+  --grad-oferta:  linear-gradient(135deg, #fffbe8 0%, #fff5fb 100%);
+  --grad-book:    linear-gradient(145deg, #fff5fb 0%, #ffe8f5 60%, #ffd4ee 100%);
+
+  --font-display: 'Fascinate', system-ui; /* titles       */
+  --font-script:  'Dancing Script', cursive;           /* decorative sub-titles */
+  --font-body:    'Poppins', sans-serif;
+
+  --space-xs:  8px;
+  --space-sm:  16px;
+  --space-md:  24px;
+  --space-lg:  40px;
+  --space-xl:  60px;
+  --space-2xl: 80px;
+
+  --radius-sm:   10px;
+  --radius-md:   16px;
+  --radius-lg:   24px;
+  --radius-xl:   32px;
+  --radius-full: 9999px;
+
+  --shadow-pink:   0 20px 60px rgba(255, 184, 228, 0.35);
+  --shadow-brown:  0 12px 40px rgba(64, 32, 17, 0.25);
+  --shadow-card:   0 20px 60px rgba(64, 32, 17, 0.08);
+  --shadow-btn:    0 8px 24px rgba(64, 32, 17, 0.3), 0 4px 0 #1a0a05;
+  --shadow-yellow: 0 8px 32px rgba(255, 222, 89, 0.45);
+
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+}

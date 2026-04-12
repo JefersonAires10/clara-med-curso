@@ -1,0 +1,148 @@
+/* =====================================================
+   sections.css — Per-Section Layout Rules
+===================================================== */
+
+/* ─────────────────────────────
+   HERO
+───────────────────────────── */
+#hero {
+  min-height: 100vh;
+  background: var(--grad-hero);
+  display: flex;
+  align-items: center;
+  padding: 60px 0 40px;
+}
+
+.blob--hero-tl { width: 500px; height: 500px; top: -120px; left: -120px; }
+.blob--hero-br { width: 400px; height: 400px; bottom: -100px; right: -80px; }
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+  align-items: center;
+  padding-top: var(--space-lg);
+  padding-bottom: var(--space-lg);
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--color-brown);
+  margin-bottom: 0;
+}
+
+.hero__sub {
+  margin-top: 18px;
+  font-size: 1.05rem;
+  color: var(--color-brown-mid);
+  line-height: 1.65;
+  max-width: 480px;
+}
+
+.hero__cta {
+  margin-top: var(--space-lg);
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.hero__visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-lg) 0;
+}
+
+/* ─────────────────────────────
+   BENEFICIOS
+───────────────────────────── */
+#beneficios {
+  background: var(--color-white);
+}
+
+.beneficios__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+  padding-top: var(--space-2xl);
+  padding-bottom: var(--space-2xl);
+}
+
+.beneficios__doll {
+  display: flex;
+  justify-content: center;
+}
+
+/* ─────────────────────────────
+   NOTAS
+───────────────────────────── */
+#notas {
+  background: var(--grad-notas);
+  color: var(--color-white);
+}
+
+.blob--notas-tr { width: 350px; height: 350px; top: -80px; right: -80px; opacity: 0.12; }
+
+.notas__inner {
+  padding-top: var(--space-2xl);
+  padding-bottom: var(--space-2xl);
+  text-align: center;
+}
+
+/* ─────────────────────────────
+   OFERTA
+───────────────────────────── */
+#oferta {
+  background: var(--grad-oferta);
+}
+
+.oferta__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+  padding-top: var(--space-2xl);
+  padding-bottom: var(--space-2xl);
+}
+
+.oferta__doll {
+  display: flex;
+  justify-content: center;
+}
+
+.oferta__grid .hero__visual {
+  position: sticky;
+  top: 375px;
+}
+
+#formulario {
+  background: var(--color-white);
+}
+
+.formulario__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+  padding-top: var(--space-2xl);
+  padding-bottom: var(--space-2xl);
+}
+
+.formulario__doll {
+  text-align: center;
+  margin-top: var(--space-lg);
+}
+
+.formulario__doll img { margin: 0 auto; }
+
+.formulario__doll-quote {
+  margin-top: 12px;
+  font-size: 0.78rem;
+  color: var(--color-brown-mid);
+  font-style: italic;
+}
